@@ -1,0 +1,13 @@
+# Claude Code internals
+.claude/
+
+# Sandbox run outputs
+sandbox/runs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.code-workspace
